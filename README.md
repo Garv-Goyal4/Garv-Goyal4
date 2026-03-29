@@ -1,16 +1,59 @@
-## Hi there 👋
+# 👋 Hi, I'm Garv Goyal
 
-<!--
-**Garv-Goyal4/Garv-Goyal4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Integrated M.Tech Student (AI & ML)
+🏫 VIT Bhopal University, India
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I am currently pursuing an Integrated M.Tech in Artificial Intelligence and Machine Learning from VIT Bhopal University.
+I am passionate about technology, problem-solving, and exploring how AI can be used to solve real-world problems.
+
+I am at the beginning of my journey and continuously working on improving my skills and building a strong foundation in programming and AI.
+
+---
+
+## 🎯 What I'm Learning
+
+* Programming (C++ / Python)
+* Artificial Intelligence & Machine Learning
+* Data Structures and Algorithms
+* Web Development Basics
+
+---
+
+## 💡 Interests
+
+* 🤖 Artificial Intelligence
+* 📊 Machine Learning
+* 💻 Software Development
+* 🌐 Emerging Technologies
+
+---
+
+## 🛠️ Skills (Beginner Level)
+
+* C++
+* Python
+* Problem Solving
+
+---
+
+## 📈 Goals
+
+* Build strong fundamentals in AI & ML
+* Work on real-world projects
+* Contribute to open-source
+* Secure internships in tech field
+
+---
+
+## 📫 Connect with Me
+
+* LinkedIn: ()
+* Email: ()
+
+---
+
+⭐ *"Learning step by step and growing in the field of AI & Technology."*
