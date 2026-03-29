@@ -51,8 +51,8 @@ I am at the beginning of my journey and continuously working on improving my ski
 
 ## 📫 Connect with Me
 
-* LinkedIn: ()
-* Email: ()
+* LinkedIn: (www.linkedin.com/in/garv-goyal-60843a387)
+* Email: (garvgoyal609@gmail.com)
 
 ---
 
