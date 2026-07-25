@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Garv Goyal
 
-🎓 Integrated M.Tech Student (AI & ML)
+🎓 Integrated M.Tech Student (AI )
 🏫 VIT Bhopal University, India
 
 ---
